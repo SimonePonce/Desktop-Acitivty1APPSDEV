@@ -13,3 +13,6 @@ This project demonstrates simple greeting messages across multiple languages and
 1. Compile and run `Main.java` with `javac Main.java && java Main`.
 2. Run `script.py` with `python script.py`.
 3. Open `index.html` in a browser to see the styled greeting and console message.
+
+   ## Feature Update Branch
+- **This section was added in the feature-update branch.**
